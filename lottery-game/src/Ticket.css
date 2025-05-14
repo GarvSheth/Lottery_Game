@@ -1,7 +1,11 @@
 .ticket{
-    background-color: linen;
+    background-color: #FF2400;
     border: 2px solid black;
     border-radius: 5px;
     margin-top: 5px;
-    
+}
+
+.generate_btn:hover{
+    transform: scale(1.02);
+    transition: .2s;
 }
