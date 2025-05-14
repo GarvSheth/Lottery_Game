@@ -10,15 +10,15 @@ export default function Lottery() {
             <p>
                 Follow the given instruction to play the game:
             </p>
-            <div style={{width: "60%"}}>
+            <div style={{textAlign: "left"}}>
                 <ul>
-                    <li>abc</li>
-                    <li>snvenr</li>
-                    <li>aldfor</li>
+                    <li style={{marginBottom: "5px"}}>Click the generate button below</li>
+                    <li style={{marginBottom: "5px"}}>If the sum of the digits of the lottery ticket you got equals 15 then you won</li>
+                    <li style={{marginBottom: "5px"}}>Make sure to try again till you don't win</li>
                 </ul>
             </div>
         </div>
-        <br /><br /><br />
+        <br /><br />
         <Ticket />
         </>
     )
